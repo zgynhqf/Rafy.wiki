@@ -9,4 +9,5 @@ C/S版本 与 B/S版本 重用服务端代码（重用服务层以下代码，�
 
 详情见：   
 1.1 版本开源地址：http://openexpressapp.codeplex.com/  
-2.9 版本开源地址：http://sourceforge.net/projects/oea/  
+2.0 版本开源地址：http://sourceforge.net/projects/oea/  
+2.9 版本开源地址：https://github.com/zgynhqf/Rafy/  
