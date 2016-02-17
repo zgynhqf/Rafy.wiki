@@ -14,4 +14,4 @@ C/S版本 与 B/S版本 重用服务端代码（重用服务层以下代码，�
 2.0 版本开源地址：http://sourceforge.net/projects/oea/  
 2.9 版本开源地址：https://github.com/zgynhqf/Rafy/
 
-开源协议：[LGPL](https://sourceforge.net/directory/license:lgplv3/)。
+开源协议：[GNU Library or Lesser General Public License version 3.0 (LGPLv3)](https://sourceforge.net/directory/license:lgplv3/)。
